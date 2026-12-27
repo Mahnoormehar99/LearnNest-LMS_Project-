@@ -15,7 +15,7 @@ Backend:
 ```
 cd backend
 npm install
-npm run seed      # creates admin: admin@learnnest.com / Admin@123
+npm run seed      # creates admin
 npm run dev
 ```
 
@@ -29,7 +29,7 @@ npm run dev
 Open http://localhost:3000  (use "localhost", not 127.0.0.1)
 
 ## Accounts
-- Admin: admin@learnnest.com / Admin@123 (created by npm run seed)
+- Admin: (created by npm run seed)
 - Instructors and students: register from the Register page.
 
 ## Configuration
